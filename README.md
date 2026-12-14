@@ -1,10 +1,10 @@
 # Team technology guidelines
 
-**State:** draft. Part of [how technical decisions flow](https://github.com/cloud-platform-core).
+**State:** draft. Part of [how technical decisions flow](https://github.com/tre-platform-core).
 
 **Proposal:** keep one place that says what applies today: principles, standards, patterns, default technologies and the external rules that affect them.
 
-**Why:** people can find the current answer without reading every decision. The history stays in [tl-rfcs](https://github.com/cloud-platform-core/tl-rfcs).
+**Why:** people can find the current answer without reading every decision. The history stays in [tl-rfcs](https://github.com/tre-platform-core/cpc-tl-rfcs).
 
 | Page | Question it answers | State |
 | --- | --- | --- |

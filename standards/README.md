@@ -14,4 +14,4 @@
 
 - [Ten proposed starting standards](proposed.md)
 
-One standard changes through its own [RFC](https://github.com/cloud-platform-core/tl-rfcs), without reopening the rest.
+One standard changes through its own [RFC](https://github.com/tre-platform-core/cpc-tl-rfcs), without reopening the rest.

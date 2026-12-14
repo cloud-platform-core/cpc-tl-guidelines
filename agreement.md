@@ -8,7 +8,7 @@
 | Author | Principal engineer |
 | Decider | Research Computing lead |
 | Review | Five working days, then two for new objections |
-| Example | [Move Nextflow to Adopt](https://github.com/cloud-platform-core/tl-rfcs/blob/main/proposals/example-nextflow-to-adopt.md) |
+| Example | [Move Nextflow to Adopt](https://github.com/tre-platform-core/cpc-tl-rfcs/blob/main/proposals/example-nextflow-to-adopt.md) |
 
 ## Summary
 
@@ -23,7 +23,7 @@ Keep one short, shared agreement on how we weigh technology choices, what we exp
 
 ## When to introduce it
 
-Not on day one. An agreement written before anything is built records guesses. Start with [RFCs](https://github.com/cloud-platform-core/tl-rfcs/blob/main/README.md) for individual decisions, learn from what gets built, then agree the defaults.
+Not on day one. An agreement written before anything is built records guesses. Start with [RFCs](https://github.com/tre-platform-core/cpc-tl-rfcs/blob/main/README.md) for individual decisions, learn from what gets built, then agree the defaults.
 
 Introduce this agreement when any two of these are true:
 
@@ -50,7 +50,7 @@ Separating the levels lets the practical detail change often while the reasoning
 | Standards and defaults | Expectations someone can check, and default technologies | Now and then | Production pipelines must pin their software versions |
 | Patterns | A tried way to meet a standard | Often | Reference each container by digest |
 
-The example chain comes from [RFC 0001](https://github.com/cloud-platform-core/tl-rfcs/blob/main/rfcs/0001-workflow-engine.md) and its [spec](https://github.com/cloud-platform-core/tl-rfcs/blob/main/specs/0001-workflow-engine-mvp.md).
+The example chain comes from [RFC 0001](https://github.com/tre-platform-core/cpc-tl-rfcs/blob/main/rfcs/0001-workflow-engine.md) and its [spec](https://github.com/tre-platform-core/cpc-tl-rfcs/blob/main/specs/0001-workflow-engine-mvp.md).
 
 Standards say how strong they are, using the words defined in [RFC 2119](https://www.rfc-editor.org/rfc/rfc2119): **must** is required, and skipping it needs the decider’s agreement; **should** is the expected choice unless there is a good reason; **may** is optional. A draft standard lists its open questions until the team has answered them.
 
@@ -103,15 +103,15 @@ flowchart TD
 | Time-limited exception | Written exception, no RFC |
 | Routine work following an adopted default | Nothing extra |
 
-If a case is unclear, the [RFC triggers](https://github.com/cloud-platform-core/tl-rfcs/blob/main/README.md#when-to-write-one) decide. A gap with no standard or pattern is a reason to propose one, so a one-off solution can become a shared one.
+If a case is unclear, the [RFC triggers](https://github.com/tre-platform-core/cpc-tl-rfcs/blob/main/README.md#when-to-write-one) decide. A gap with no standard or pattern is a reason to propose one, so a one-off solution can become a shared one.
 
 ### Followed through in Example Lab
 
 | Step | What happens |
 | --- | --- |
-| [RFC 0001](https://github.com/cloud-platform-core/tl-rfcs/blob/main/rfcs/0001-workflow-engine.md) accepted | Nextflow enters the register in Trial |
-| [Spec 0001](https://github.com/cloud-platform-core/tl-rfcs/blob/main/specs/0001-workflow-engine-mvp.md) built | A read QC pipeline tests the decision |
-| Success signals checked | The [example proposal](https://github.com/cloud-platform-core/tl-rfcs/blob/main/proposals/example-nextflow-to-adopt.md) asks to Adopt it on Slurm |
+| [RFC 0001](https://github.com/tre-platform-core/cpc-tl-rfcs/blob/main/rfcs/0001-workflow-engine.md) accepted | Nextflow enters the register in Trial |
+| [Spec 0001](https://github.com/tre-platform-core/cpc-tl-rfcs/blob/main/specs/0001-workflow-engine-mvp.md) built | A read QC pipeline tests the decision |
+| Success signals checked | The [example proposal](https://github.com/tre-platform-core/cpc-tl-rfcs/blob/main/proposals/example-nextflow-to-adopt.md) asks to Adopt it on Slurm |
 | Practice settles | Referencing containers by digest is written up as a pattern |
 | Revisit trigger fires | A new RFC reconsiders the choice |
 

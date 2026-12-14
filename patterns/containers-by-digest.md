@@ -1,6 +1,6 @@
 # Reference containers by digest
 
-> Fictional Example Lab pattern, taken from [Spec 0001](https://github.com/cloud-platform-core/tl-rfcs/blob/main/specs/0001-workflow-engine-mvp.md).
+> Fictional Example Lab pattern, taken from [Spec 0001](https://github.com/tre-platform-core/cpc-tl-rfcs/blob/main/specs/0001-workflow-engine-mvp.md).
 
 **Problem:** an image tag can later point to different content.
 
