@@ -17,7 +17,7 @@ flowchart TD
     I -->|Revisit trigger met| C
 ```
 
-"Significant" is defined in [When to write one](https://github.com/tre-platform-core/cpc-tl-rfcs/blob/main/README.md#when-to-write-one).
+"Significant" is defined in [When to write one](https://github.com/cloud-platform-core/cpc-tl-rfcs/blob/main/README.md#when-to-write-one).
 
 | Stage | Output | Accountable | Ready to move on when |
 | --- | --- | --- | --- |

@@ -20,8 +20,8 @@ An entry records: name, ring, scope, owner, link to the decision, and next revie
 | Technology | Ring | Scope | Owner | Decision | Next review |
 | --- | --- | --- | --- | --- | --- |
 | Slurm | Adopt | Existing local cluster | Research Computing lead | In use before the register | Six months after first entry |
-| Nextflow | Trial | New production pipelines | Research Computing lead | [RFC 0001](https://github.com/tre-platform-core/cpc-tl-rfcs/blob/main/rfcs/0001-workflow-engine.md); [proposal to Adopt on Slurm](https://github.com/tre-platform-core/cpc-tl-rfcs/blob/main/proposals/example-nextflow-to-adopt.md) in review | 90 days after the pilot starts |
-| AWS Batch | Trial | Synthetic data only | Research Computing lead | [RFC 0001](https://github.com/tre-platform-core/cpc-tl-rfcs/blob/main/rfcs/0001-workflow-engine.md) | Six months |
+| Nextflow | Trial | New production pipelines | Research Computing lead | [RFC 0001](https://github.com/cloud-platform-core/cpc-tl-rfcs/blob/main/rfcs/0001-workflow-engine.md); [proposal to Adopt on Slurm](https://github.com/cloud-platform-core/cpc-tl-rfcs/blob/main/proposals/example-nextflow-to-adopt.md) in review | 90 days after the pilot starts |
+| AWS Batch | Trial | Synthetic data only | Research Computing lead | [RFC 0001](https://github.com/cloud-platform-core/cpc-tl-rfcs/blob/main/rfcs/0001-workflow-engine.md) | Six months |
 
 ## Changing an entry
 
